@@ -1,205 +1,104 @@
 "use client";
-import ip from "ip";
-import { FormEvent, useState } from "react";
 
-export default function IpCalculator({lang="en"}) {
-  const [ipv4, setIpv4] = useState("10.0.0.1");
-  const [subnet, setSubnet] = useState(24);
-  const [address, setAddress] = useState(ip.cidrSubnet("10.0.0.1/24"));
-  const handleChange = (e) => {
-    const inputValue = e.target.value;
-    // Allow empty input
-    if (inputValue === "") {
-      setIpv4(inputValue);
-      return;
-    }
-    // Prevent input if it's not a valid IPv4 character
-    if (!isValidIPv4Character(inputValue.slice(-1))) {
-      return;
-    }
-    setIpv4(inputValue);
-  };
+import { useId, useState } from "react";
+import { IconArrowRight } from "@tabler/icons-react";
+import { calculateIpv4Subnet } from "@/lib/ipv4";
 
-  const isValidIPv4Character = (char) => {
-    // Only allow digits, periods (.), and slashes (/) in the input
-    return /^[0-9.]$/.test(char);
-  };
+const defaultAddress = "10.0.0.1";
+const defaultPrefix = "24";
+const octet = "([0-9]{1,2}|[01][0-9]{2}|2[0-4][0-9]|25[0-5])";
+const ipv4Pattern = octet + "(\\." + octet + "){3}";
 
-  const handleChange2 = (e) => {
-    const inputValue = e.target.value;
-    if (inputValue >= 33 || inputValue < 0) {
-      return;
-    }
-    setSubnet(inputValue);
-  };
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    const ipaddress = e.currentTarget[0].value;
-    const subnetmask = e.currentTarget[1].value;
-    console.log(ipaddress, subnetmask);
-    setAddress(ip.cidrSubnet(ipaddress + "/" + subnetmask));
-  };
-  if (lang === "en"){
-  return (
-    <div>
-      <form className="flex flex-col gap-3 mt-7" onSubmit={handleSubmit}>
-        <div className="flex justify-center mr-14">
-          <input
-            className="bg-transparent border-hue border-solid border-1 pl-2 min-w-14 w-fit max-w-[10.5rem] shadow-hue text-xl shadow-md drop-shadow-xl text-white rounded-lg"
-            type="text"
-            minLength={7}
-            maxLength={15}
-            size={15}
-            onChange={handleChange}
-            value={ipv4}
-            pattern="^((\d{1,2}|1\d\d|2[0-4]\d|25[0-5])\.){3}(\d{1,2}|1\d\d|2[0-4]\d|25[0-5])$"
-            required
-            tabIndex={1}
-          />
-          <span className="text-xl mx-2 text-hue">/</span>
-          <input
-            type="number"
-            value={subnet}
-            required
-            onChange={handleChange2}
-            tabIndex={2}
-            className="bg-transparent border-hue border-solid border-1 pl-2 w-12 [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none shadow-hue text-xl shadow-md drop-shadow-xl text-white rounded-lg"
-          />
-        </div>
-        <input
-          className="bg-hue text-white rounded-lg shadow-hue shadow-md drop-shadow-xl px-4 py-2 cursor-pointer border border-transparent hover:border-hue active:shadow-none active:drop-shadow-none"
-          type="submit"
-          value="Calculate"
-        />
-      </form>
-      <table className="w-fit mt-10 mx-auto">
-        <tbody>
-          <tr>
-            <th>Name</th>
-            <th>Value</th>
-          </tr>
-          <tr className="mt-24">
-            <td className="pr-24">Network Address</td>
-            <td className="text-right">{address.networkAddress}</td>
-          </tr>
-          <tr>
-            <td className="pr-24">Subnet mask</td>
-            <td className="text-right">{address.subnetMask}</td>
-          </tr>
-          <tr>
-            <td>First-last address</td>
-            <td className="text-right">
-              {address.firstAddress} - {address.lastAddress}
-            </td>
-          </tr>
-          <tr>
-            <td>Broadcast address</td>
-            <td className="text-right">{address.broadcastAddress}</td>
-          </tr>
-          <tr>
-            <td>Length</td>
-            <td className="text-right">{address.length}</td>
-          </tr>
-          <tr>
-            <td>Number of hosts</td>
-            <td className="text-right">{address.numHosts}</td>
-          </tr>
-          <tr>
-            <td>Public Address</td>
-            <td className="text-right">
-              {ip.isPublic(address.networkAddress) ? "Yes" : "No"}
-            </td>
-          </tr>
-          <tr>
-            <td>Private Address</td>
-            <td className="text-right">
-              {ip.isPrivate(address.networkAddress) ? "Yes" : "No"}
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  );}
-  else if (lang === "hu"){
-    return (
-      <div>
-      <form className="flex flex-col gap-3 mt-7" onSubmit={handleSubmit}>
-        <div className="flex justify-center mr-14">
-          <input
-            className="bg-transparent border-hue border-solid border-1 pl-2 min-w-14 w-fit max-w-[10.5rem] shadow-hue text-xl shadow-md drop-shadow-xl text-white rounded-lg"
-            type="text"
-            minLength={7}
-            maxLength={15}
-            size={15}
-            onChange={handleChange}
-            value={ipv4}
-            pattern="^((\d{1,2}|1\d\d|2[0-4]\d|25[0-5])\.){3}(\d{1,2}|1\d\d|2[0-4]\d|25[0-5])$"
-            required
-            tabIndex={1}
-          />
-          <span className="text-xl mx-2 text-hue">/</span>
-          <input
-            type="number"
-            value={subnet}
-            required
-            onChange={handleChange2}
-            tabIndex={2}
-            className="bg-transparent border-hue border-solid border-1 pl-2 w-12 [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none shadow-hue text-xl shadow-md drop-shadow-xl text-white rounded-lg"
-          />
-        </div>
-        <input
-          className="bg-hue text-white rounded-lg shadow-hue shadow-md drop-shadow-xl px-4 py-2 cursor-pointer border border-transparent hover:border-hue active:shadow-none active:drop-shadow-none"
-          type="submit"
-          value="Számolás"
-        />
-      </form>
-      <table className="w-fit mt-10 mx-auto">
-        <tbody>
-          <tr>
-            <th>Név</th>
-            <th>Érték</th>
-          </tr>
-          <tr className="mt-24">
-            <td className="pr-24">Hálózati cím</td>
-            <td className="text-right">{address.networkAddress}</td>
-          </tr>
-          <tr>
-            <td className="pr-24">Alhálózati maszk</td>
-            <td className="text-right">{address.subnetMask}</td>
-          </tr>
-          <tr>
-            <td>Első/Utolsó cím</td>
-            <td className="text-right">
-              {address.firstAddress} - {address.lastAddress}
-            </td>
-          </tr>
-          <tr>
-            <td>Szórási cím</td>
-            <td className="text-right">{address.broadcastAddress}</td>
-          </tr>
-          <tr>
-            <td>Méret</td>
-            <td className="text-right">{address.length}</td>
-          </tr>
-          <tr>
-            <td>Eszközök száma</td>
-            <td className="text-right">{address.numHosts}</td>
-          </tr>
-          <tr>
-            <td>Publikus cím</td>
-            <td className="text-right">
-              {ip.isPublic(address.networkAddress) ? "Igen" : "Nem"}
-            </td>
-          </tr>
-          <tr>
-            <td>Privát cím</td>
-            <td className="text-right">
-              {ip.isPrivate(address.networkAddress) ? "Igen" : "Nem"}
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    )
+const copy = {
+  en: {
+    address: "IPv4 address", prefix: "Prefix length", calculate: "Calculate",
+    results: "Subnet results", network: "Network address", mask: "Subnet mask",
+    range: "Usable range", broadcast: "Broadcast address", length: "Total addresses",
+    hosts: "Usable addresses", public: "Public address", private: "Private address",
+    yes: "Yes", no: "No",
+    invalid: "Enter four numbers between 0 and 255, separated by dots.",
+  },
+  hu: {
+    address: "IPv4-cím", prefix: "Előtag (0–32 bit)", calculate: "Számolás",
+    results: "Az alhálózat adatai", network: "Hálózati cím", mask: "Alhálózati maszk",
+    range: "Első és utolsó kiosztható cím", broadcast: "Szórási cím", length: "Összes cím",
+    hosts: "Kiosztható címek száma", public: "Publikus cím", private: "Privát cím",
+    yes: "Igen", no: "Nem",
+    invalid: "Adj meg négy 0 és 255 közötti számot ponttal elválasztva.",
+  },
+};
+
+export default function IpCalculator({ lang = "en" }) {
+  const id = useId();
+  const labels = copy[lang] ?? copy.en;
+  const [ipv4, setIpv4] = useState(defaultAddress);
+  const [prefix, setPrefix] = useState(defaultPrefix);
+  const [subnet, setSubnet] = useState(() => calculateIpv4Subnet(defaultAddress, defaultPrefix));
+
+  function handleSubmit(event) {
+    event.preventDefault();
+    const result = calculateIpv4Subnet(ipv4, prefix);
+    if (result) setSubnet(result);
   }
+
+  const results = [
+    [labels.network, subnet.networkAddress],
+    [labels.mask, subnet.subnetMask],
+    [labels.range, <>{subnet.firstAddress} <span aria-hidden="true">–</span> {subnet.lastAddress}</>],
+    [labels.broadcast, subnet.broadcastAddress],
+    [labels.length, subnet.length],
+    [labels.hosts, subnet.numHosts],
+    [labels.public, subnet.isPublic ? labels.yes : labels.no],
+    [labels.private, subnet.isPrivate ? labels.yes : labels.no],
+  ];
+
+  return (
+    <div className="subnet-calculator">
+      <form className="subnet-form" onSubmit={handleSubmit}>
+        <label htmlFor={id + "-address"}>
+          {labels.address}
+          <input
+            id={id + "-address"}
+            name="ipv4"
+            type="text"
+            autoComplete="off"
+            spellCheck={false}
+            maxLength={15}
+            pattern={ipv4Pattern}
+            title={labels.invalid}
+            value={ipv4}
+            onChange={(event) => setIpv4(event.target.value)}
+            required
+          />
+        </label>
+        <label htmlFor={id + "-prefix"}>
+          {labels.prefix}
+          <input
+            id={id + "-prefix"}
+            name="prefix"
+            type="number"
+            min={0}
+            max={32}
+            value={prefix}
+            onChange={(event) => setPrefix(event.target.value)}
+            required
+          />
+        </label>
+        <button className="study-button" type="submit">
+          {labels.calculate} <IconArrowRight size={19} aria-hidden="true" />
+        </button>
+      </form>
+      <section className="subnet-results" aria-labelledby={id + "-results"} aria-live="polite">
+        <h2 id={id + "-results"}>{labels.results}</h2>
+        <dl>
+          {results.map(([label, value]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    </div>
+  );
 }

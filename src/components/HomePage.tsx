@@ -1,73 +1,96 @@
-"use client";
-import { useTheme } from "next-themes";
-import { AuroraText } from "./magicui/aurora-text";
-import localFont from "next/font/local";
 import Link from "next/link";
-import { IconAppWindow, IconSitemap, IconWorld } from "@tabler/icons-react";
-export const caveat = localFont({
-  src: "../CaveatBrush-Regular.ttf",
-  variable: "--font-caveat",
-  display: "swap",
-});
+import {
+  IconArrowDown,
+  IconArrowRight,
+  IconBinary,
+  IconCalculator,
+  IconCode,
+  IconNetwork,
+  IconTerminal2,
+} from "@tabler/icons-react";
+
+export const studyTopics = [
+  {
+    name: "Hálózat",
+    href: "/halozat",
+    practiceHref: "/gyakorlas/halozat",
+    description: "IP-címzés, alhálózatok és Cisco Packet Tracer.",
+    practice: "Számolj alhálózatot, és vizsgáld meg, mikor kell átjáró.",
+    icon: IconNetwork,
+  },
+  {
+    name: "Python",
+    href: "/py",
+    practiceHref: "/gyakorlas/python",
+    description: "Változók, ciklusok, függvények és fájlkezelés.",
+    practice: "Kövesd a program futását, majd írj egy rövid függvényt.",
+    icon: IconBinary,
+  },
+  {
+    name: "Webfejlesztés",
+    href: "/web",
+    practiceHref: "/gyakorlas/web",
+    description: "HTML, CSS, űrlapok és ellenőrzés validátorral.",
+    practice: "Javíts ki egy űrlapot, és készíts tördelődő kártyarácsot.",
+    icon: IconCode,
+  },
+];
+
 export function HomePage() {
-  const { resolvedTheme } = useTheme();
   return (
-    <>
-      <main
-        suppressHydrationWarning
-        className="flex z-10 flex-col items-center justify-between min-h-[80vh]"
-      >
-        <header
-          suppressHydrationWarning
-          className="pt-24 flex flex-col items-center justify-center w-full gap-4"
-        >
-          <h1
-            suppressHydrationWarning
-            className={`text-5xl -rotate-2 sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold uppercase tracking-widest ${caveat.className}`}
-          >
-            <AuroraText
-              colors={
-                resolvedTheme === "dark"
-                  ? ["#22c55e", "#6d28d9", "#059669", "#9333ea"]
-                  : undefined
-              }
-            >
-              Ágazati
-            </AuroraText>
-          </h1>
-        </header>
-        <section className="flex flex-col shadow-xl md:flex-row min-h-48 p-4 md:px-8 rounded-xl items-center justify-evenly w-full gap-6 border bg-black/5  border-gray-800/25 dark:border-gray-200/15 backdrop-blur group">
-          <Link
-            href="/halozat"
-            className="group/card size-24 w-full py-2 gap-2 rounded-xl transition-all flex-col duration-500 border flex items-center justify-center backdrop-blur bg-neutral-900/7 dark:bg-white/5
-    hover:scale-110 hover:-translate-y-6 hover:dark:border-border hover:border-gray-800/20 border-transparent
-    group-has-[.group\/card:hover]:opacity-40 hover:!opacity-100"
-          >
-            <IconSitemap className="size-8" />
-            <h2 className="font-semibold text-sm">Hálózat</h2>
+    <div className="study-home">
+      <section className="study-intro" aria-labelledby="home-title">
+        <h1 id="home-title">Ágazati felkészülés</h1>
+        <p>Jegyzetek és megoldással ellátott feladatok az informatikai ágazati vizsgához. Gyakorolj hálózatot, Pythont és webfejlesztést.</p>
+        <div className="study-actions">
+          <Link href="/gyakorlas" className="study-button">
+            Gyakorlás indítása <IconArrowRight size={20} aria-hidden="true" />
           </Link>
+          <a href="#temakorok" className="study-secondary">Témakörök <IconArrowDown size={17} aria-hidden="true" /></a>
+        </div>
+      </section>
 
-          <Link
-            href="/py"
-            className="group/card size-24 w-full gap-2 rounded-xl transition-all flex-col duration-500 border flex items-center justify-center backdrop-blur bg-neutral-900/7 dark:bg-white/5
-    hover:scale-110 hover:-translate-y-6 hover:dark:border-border hover:border-gray-800/20 border-transparent
-    group-has-[.group\/card:hover]:opacity-40 hover:!opacity-100"
-          >
-            <IconAppWindow className="size-8" />
-            <h2 className="font-semibold text-sm">Python</h2>
-          </Link>
+      <section className="study-topic-section" id="temakorok" aria-labelledby="topics-title">
+        <h2 id="topics-title">Témakörök</h2>
+        <ul className="study-topics">
+          {studyTopics.map(({ name, href, description, icon: Icon }) => (
+            <li key={href}>
+              <Link href={href} className="study-topic">
+                <span className="study-topic-icon"><Icon size={24} stroke={1.7} aria-hidden="true" /></span>
+                <span className="study-topic-title">{name} <IconArrowRight size={19} aria-hidden="true" /></span>
+                <span className="study-topic-description">{description}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
-          <Link
-            href="/web"
-            className="group/card size-24 w-full gap-2 rounded-xl transition-all flex-col duration-500 border flex items-center justify-center backdrop-blur bg-neutral-900/7 dark:bg-white/5
-    hover:scale-110 hover:-translate-y-6 hover:dark:border-border hover:border-gray-800/20 border-transparent
-    group-has-[.group\/card:hover]:opacity-40 hover:!opacity-100"
-          >
-            <IconWorld className="size-8" />
-            <h2 className="font-semibold text-sm">Web</h2>
+      <section className="study-tools" aria-labelledby="tools-title">
+        <div>
+          <h2 id="tools-title">Hálózati eszközök</h2>
+          <p>Számolj, ellenőrizz, vagy keress vissza egy parancsot.</p>
+        </div>
+        <ul className="study-link-list">
+          <li><Link href="/halozat/calculate"><IconCalculator size={22} aria-hidden="true" /> Alhálózat-kalkulátor <IconArrowRight size={19} aria-hidden="true" /></Link></li>
+          <li><Link href="/halozat/commands"><IconTerminal2 size={22} aria-hidden="true" /> Packet Tracer-parancsok <IconArrowRight size={19} aria-hidden="true" /></Link></li>
+        </ul>
+      </section>
+    </div>
+  );
+}
+
+export function PracticeTopics() {
+  return (
+    <ul className="study-practice-list">
+      {studyTopics.map(({ name, practiceHref, practice, icon: Icon }) => (
+        <li key={practiceHref}>
+          <Link href={practiceHref}>
+            <span className="study-topic-icon"><Icon size={24} stroke={1.7} aria-hidden="true" /></span>
+            <span><strong>{name}</strong><span className="study-practice-description">{practice}</span></span>
+            <IconArrowRight size={20} aria-hidden="true" />
           </Link>
-        </section>
-      </main>
-    </>
+        </li>
+      ))}
+    </ul>
   );
 }

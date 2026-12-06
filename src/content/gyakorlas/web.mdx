@@ -1,0 +1,69 @@
+import { ExerciseAnswer } from "@/components/ExerciseAnswer";
+
+export const metadata = {
+  title: "Webfejlesztési feladatok",
+  description: "HTML-űrlap, reszponzív CSS-rács és billentyűzetes ellenőrzés gyakorlása.",
+};
+
+# Webfejlesztési feladatok
+
+Hozz létre egy helyi HTML-fájlt, és ellenőrizd a megoldásokat asztali és keskeny nézetben. Próbáld végig billentyűzettel is.
+
+## Címke és kötelező mező
+
+Készíts jelentkezési űrlapot e-mail-cím mezővel és küldés gombbal. A mezőnek legyen látható, programból is társítható címkéje. A böngésző jelezze az üres vagy hibás formátumú e-mail-címet. A feladat helyi előnézetben fut, szerveroldali feldolgozás nélkül.
+
+<ExerciseAnswer>
+
+```html
+<form>
+  <label for="email">E-mail-cím</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+  <button type="submit">Jelentkezés</button>
+</form>
+```
+
+A `for` értéke megegyezik az input `id` értékével. A `required` az üres mezőt, a `type="email"` pedig a hibás formátumot jelzi. Teszteld üresen és például a `diak@example.com` címmel.
+
+</ExerciseAnswer>
+
+## Tördelődő tantárgylista
+
+Rendezz három tantárgykártyát rácsba. Ha már nem fér el egy körülbelül 16 rem széles oszlop, a kártyák törjenek a következő sorba. Egy nagyon keskeny kijelzőn se keletkezzen vízszintes görgetés.
+
+<ExerciseAnswer>
+
+```css
+.tantargyak {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+}
+```
+
+Az `auto-fit` annyi oszlopot hoz létre, amennyi befér. A `min(100%, 16rem)` megengedi, hogy az oszlop 16 remnél keskenyebb legyen, ha a teljes rendelkezésre álló hely kisebb.
+
+</ExerciseAnswer>
+
+## Látható billentyűzetfókusz
+
+Egy oldalon a hivatkozások csak akkor kapnak kiemelést, amikor rájuk mutat az egér. Egészítsd ki a stílust, hogy Tab billentyűvel lépkedve is egyértelmű legyen, melyik hivatkozás van fókuszban.
+
+<ExerciseAnswer>
+
+```css
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+```
+
+A `:focus-visible` a böngésző által indokoltnak ítélt esetben, például billentyűzetes navigációnál, láthatóvá teszi a fókuszt. A linkeket a Tab és a Shift+Tab segítségével járd végig.
+
+</ExerciseAnswer>
+
+A [HTML-validátor](/web/htmlvalidator) és a [CSS-validátor](/web/cssvalidator) jegyzetével a jelölést és a stíluslapot is ellenőrizheted.

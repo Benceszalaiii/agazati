@@ -1,24 +1,19 @@
-import { MetaRecord } from "nextra";
-const meta: MetaRecord = {
+import type { MetaRecord } from "nextra";
+
+export default {
   index: {
     display: "hidden",
     theme: {
+      layout: "full",
       toc: false,
       pagination: false,
       timestamp: false,
       breadcrumb: false,
       sidebar: false,
     },
-    title: "Ágazati felkészülés | Khrone",
   },
-donate: {
-type: 'page',
-title: 'Show love💜',
-href: 'https://checkout.revolut.com/pay/0761788e-a89d-4e91-8b3b-25bb550431ba'
-},
-  halozat: "Hálózat",
-  py: "Python",
-  web: "Web",
-};
-
-export default meta;
+  halozat: { type: "page", title: "Hálózat" },
+  py: { type: "page", title: "Python" },
+  web: { type: "page", title: "Web" },
+  gyakorlas: { type: "page", title: "Gyakorlás", theme: { timestamp: false } },
+} satisfies MetaRecord;

@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T18:41:46+00:00",
+  "title": "Design System: Jedlik Info Ágazati",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Crest Blue",
+        "tonalRamp": [
+          "oklch(15% 0.1330 261.3)",
+          "oklch(26% 0.1330 261.3)",
+          "oklch(38% 0.1330 261.3)",
+          "oklch(49% 0.1330 261.3)",
+          "oklch(61% 0.1330 261.3)",
+          "oklch(72% 0.1330 261.3)",
+          "oklch(84% 0.1330 261.3)",
+          "oklch(95% 0.1330 261.3)"
+        ]
+      },
+      "on-primary": {
+        "role": "primary",
+        "displayName": "Action Text",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.9)",
+          "oklch(26% 0.0000 89.9)",
+          "oklch(38% 0.0000 89.9)",
+          "oklch(49% 0.0000 89.9)",
+          "oklch(61% 0.0000 89.9)",
+          "oklch(72% 0.0000 89.9)",
+          "oklch(84% 0.0000 89.9)",
+          "oklch(95% 0.0000 89.9)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "White Canvas",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Soft Neutral Surface",
+        "tonalRamp": [
+          "oklch(15% 0.0011 197.1387)",
+          "oklch(26% 0.0011 197.1387)",
+          "oklch(38% 0.0011 197.1387)",
+          "oklch(49% 0.0011 197.1387)",
+          "oklch(61% 0.0011 197.1387)",
+          "oklch(72% 0.0011 197.1387)",
+          "oklch(84% 0.0011 197.1387)",
+          "oklch(95% 0.0011 197.1387)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Reading Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0128 248.5103)",
+          "oklch(26% 0.0128 248.5103)",
+          "oklch(38% 0.0128 248.5103)",
+          "oklch(49% 0.0128 248.5103)",
+          "oklch(61% 0.0128 248.5103)",
+          "oklch(72% 0.0128 248.5103)",
+          "oklch(84% 0.0128 248.5103)",
+          "oklch(95% 0.0128 248.5103)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Secondary Text",
+        "tonalRamp": [
+          "oklch(15% 0.008 248)",
+          "oklch(26% 0.008 248)",
+          "oklch(38% 0.008 248)",
+          "oklch(49% 0.008 248)",
+          "oklch(61% 0.008 248)",
+          "oklch(72% 0.008 248)",
+          "oklch(84% 0.008 248)",
+          "oklch(95% 0.008 248)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Neutral Divider",
+        "tonalRamp": [
+          "oklch(15% 0.0118 231.6594)",
+          "oklch(26% 0.0118 231.6594)",
+          "oklch(38% 0.0118 231.6594)",
+          "oklch(49% 0.0118 231.6594)",
+          "oklch(61% 0.0118 231.6594)",
+          "oklch(72% 0.0118 231.6594)",
+          "oklch(84% 0.0118 231.6594)",
+          "oklch(95% 0.0118 231.6594)"
+        ]
+      },
+      "wash": {
+        "role": "primary",
+        "displayName": "Blue Wash",
+        "tonalRamp": [
+          "oklch(15% 0.0161 262.8)",
+          "oklch(26% 0.0161 262.8)",
+          "oklch(38% 0.0161 262.8)",
+          "oklch(49% 0.0161 262.8)",
+          "oklch(61% 0.0161 262.8)",
+          "oklch(72% 0.0161 262.8)",
+          "oklch(84% 0.0161 262.8)",
+          "oklch(95% 0.0161 262.8)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Subnet Navy",
+        "tonalRamp": [
+          "oklch(15% 0.0715 261.9)",
+          "oklch(26% 0.0715 261.9)",
+          "oklch(38% 0.0715 261.9)",
+          "oklch(49% 0.0715 261.9)",
+          "oklch(61% 0.0715 261.9)",
+          "oklch(72% 0.0715 261.9)",
+          "oklch(84% 0.0715 261.9)",
+          "oklch(95% 0.0715 261.9)"
+        ]
+      },
+      "panel-muted": {
+        "role": "neutral",
+        "displayName": "Subnet Secondary Text",
+        "tonalRamp": [
+          "oklch(15% 0.0426 261.7)",
+          "oklch(26% 0.0426 261.7)",
+          "oklch(38% 0.0426 261.7)",
+          "oklch(49% 0.0426 261.7)",
+          "oklch(61% 0.0426 261.7)",
+          "oklch(72% 0.0426 261.7)",
+          "oklch(84% 0.0426 261.7)",
+          "oklch(95% 0.0426 261.7)"
+        ]
+      },
+      "panel-line": {
+        "role": "neutral",
+        "displayName": "Quiz Divider",
+        "tonalRamp": [
+          "oklch(15% 0.0839 261.6)",
+          "oklch(26% 0.0839 261.6)",
+          "oklch(38% 0.0839 261.6)",
+          "oklch(49% 0.0839 261.6)",
+          "oklch(61% 0.0839 261.6)",
+          "oklch(72% 0.0839 261.6)",
+          "oklch(84% 0.0839 261.6)",
+          "oklch(95% 0.0839 261.6)"
+        ]
+      },
+      "primary-dark": {
+        "role": "primary",
+        "displayName": "Crest Blue (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.1080 262.4)",
+          "oklch(26% 0.1080 262.4)",
+          "oklch(38% 0.1080 262.4)",
+          "oklch(49% 0.1080 262.4)",
+          "oklch(61% 0.1080 262.4)",
+          "oklch(72% 0.1080 262.4)",
+          "oklch(84% 0.1080 262.4)",
+          "oklch(95% 0.1080 262.4)"
+        ]
+      },
+      "on-primary-dark": {
+        "role": "primary",
+        "displayName": "Action Text (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0622 263.2)",
+          "oklch(26% 0.0622 263.2)",
+          "oklch(38% 0.0622 263.2)",
+          "oklch(49% 0.0622 263.2)",
+          "oklch(61% 0.0622 263.2)",
+          "oklch(72% 0.0622 263.2)",
+          "oklch(84% 0.0622 263.2)",
+          "oklch(95% 0.0622 263.2)"
+        ]
+      },
+      "canvas-dark": {
+        "role": "neutral",
+        "displayName": "Black Canvas",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "surface-dark": {
+        "role": "neutral",
+        "displayName": "Charcoal Surface",
+        "tonalRamp": [
+          "oklch(15% 0.008 274.5332)",
+          "oklch(26% 0.008 274.5332)",
+          "oklch(38% 0.008 274.5332)",
+          "oklch(49% 0.008 274.5332)",
+          "oklch(61% 0.008 274.5332)",
+          "oklch(72% 0.008 274.5332)",
+          "oklch(84% 0.008 274.5332)",
+          "oklch(95% 0.008 274.5332)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Reading Ink (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0025 228.7857)",
+          "oklch(26% 0.0025 228.7857)",
+          "oklch(38% 0.0025 228.7857)",
+          "oklch(49% 0.0025 228.7857)",
+          "oklch(61% 0.0025 228.7857)",
+          "oklch(72% 0.0025 228.7857)",
+          "oklch(84% 0.0025 228.7857)",
+          "oklch(95% 0.0025 228.7857)"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Secondary Text (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0078 247.9662)",
+          "oklch(26% 0.0078 247.9662)",
+          "oklch(38% 0.0078 247.9662)",
+          "oklch(49% 0.0078 247.9662)",
+          "oklch(61% 0.0078 247.9662)",
+          "oklch(72% 0.0078 247.9662)",
+          "oklch(84% 0.0078 247.9662)",
+          "oklch(95% 0.0078 247.9662)"
+        ]
+      },
+      "border-dark": {
+        "role": "neutral",
+        "displayName": "Neutral Divider (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0047 248.0045)",
+          "oklch(26% 0.0047 248.0045)",
+          "oklch(38% 0.0047 248.0045)",
+          "oklch(49% 0.0047 248.0045)",
+          "oklch(61% 0.0047 248.0045)",
+          "oklch(72% 0.0047 248.0045)",
+          "oklch(84% 0.0047 248.0045)",
+          "oklch(95% 0.0047 248.0045)"
+        ]
+      },
+      "wash-dark": {
+        "role": "primary",
+        "displayName": "Blue Wash (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0519 257.5)",
+          "oklch(26% 0.0519 257.5)",
+          "oklch(38% 0.0519 257.5)",
+          "oklch(49% 0.0519 257.5)",
+          "oklch(61% 0.0519 257.5)",
+          "oklch(72% 0.0519 257.5)",
+          "oklch(84% 0.0519 257.5)",
+          "oklch(95% 0.0519 257.5)"
+        ]
+      },
+      "panel-dark": {
+        "role": "neutral",
+        "displayName": "Subnet Navy (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0759 261.6)",
+          "oklch(26% 0.0759 261.6)",
+          "oklch(38% 0.0759 261.6)",
+          "oklch(49% 0.0759 261.6)",
+          "oklch(61% 0.0759 261.6)",
+          "oklch(72% 0.0759 261.6)",
+          "oklch(84% 0.0759 261.6)",
+          "oklch(95% 0.0759 261.6)"
+        ]
+      },
+      "panel-line-dark": {
+        "role": "neutral",
+        "displayName": "Quiz Divider (Dark)",
+        "tonalRamp": [
+          "oklch(15% 0.0686 259.4)",
+          "oklch(26% 0.0686 259.4)",
+          "oklch(38% 0.0686 259.4)",
+          "oklch(49% 0.0686 259.4)",
+          "oklch(61% 0.0686 259.4)",
+          "oklch(72% 0.0686 259.4)",
+          "oklch(84% 0.0686 259.4)",
+          "oklch(95% 0.0686 259.4)"
+        ]
+      },
+      "quiz-accent": {
+        "role": "primary",
+        "displayName": "Quiz Focus Blue",
+        "tonalRamp": [
+          "color-mix(in oklch, #b7d0ff 15%, black)",
+          "color-mix(in oklch, #b7d0ff 26%, black)",
+          "color-mix(in oklch, #b7d0ff 38%, black)",
+          "color-mix(in oklch, #b7d0ff 49%, black)",
+          "color-mix(in oklch, #b7d0ff 61%, black)",
+          "color-mix(in oklch, #b7d0ff 72%, black)",
+          "color-mix(in oklch, #b7d0ff 84%, black)",
+          "color-mix(in oklch, #b7d0ff 95%, black)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Homepage introduction."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Lesson and practice page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings on study surfaces."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Questions, explanations, and study prose."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary and secondary action labels."
+      },
+      "mono": {
+        "displayName": "Monospace",
+        "purpose": "Code, IPv4 notation, and technical values."
+      }
+    },
+    "motion": [
+      {
+        "name": "disclosure-chevron",
+        "value": "transform 160ms ease-out",
+        "purpose": "Rotates the disclosure chevron. Reduced motion removes the transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-home",
+        "value": "49rem"
+      },
+      {
+        "name": "calculator-action-row",
+        "value": "37rem"
+      },
+      {
+        "name": "compact-brand",
+        "value": "28rem"
+      },
+      {
+        "name": "stack-result-values",
+        "value": "23rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Starts practice or submits the calculator.",
+      "html": "<a class=\"ds-primary\" href=\"#gyakorlas\">Gyakorlás indítása <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l14 0\"/><path d=\"M13 18l6 -6\"/><path d=\"M13 6l6 6\"/></svg></a>",
+      "css": ".ds-primary { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; gap: .625rem; border-radius: .625rem; color: var(--study-primary, #2d57a4); font-size: .925rem; font-weight: 630; text-decoration: none; padding-inline: 1.05rem; background: var(--study-primary, #2d57a4); color: var(--study-on-primary, #fff); font-family: var(--font-study-sans, Geist), system-ui, sans-serif; border: 0; cursor: pointer; }\n.ds-primary:hover { background: color-mix(in srgb, var(--study-primary, #2d57a4) 87%, var(--study-ink, oklch(0.1884 0.0128 248.5103)) 13%); }\n.ds-primary:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "An inline navigation action beside the primary action.",
+      "html": "<a class=\"ds-secondary\" href=\"#temakorok\">Témakörök <svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5l0 14\"/><path d=\"M18 13l-6 6\"/><path d=\"M6 13l6 6\"/></svg></a>",
+      "css": ".ds-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; gap: .625rem; border-radius: .625rem; color: var(--study-primary, #2d57a4); font-size: .925rem; font-weight: 630; text-decoration: none; font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-secondary:hover { text-decoration: underline; text-underline-offset: .2em; }\n.ds-secondary:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "A compact search field in the header.",
+      "html": "<input class=\"ds-search\" type=\"search\" aria-label=\"Keresés a tananyagban\" placeholder=\"Keresés…\">",
+      "css": ".ds-search { background: var(--study-bg, oklch(1 0 0)); color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); border: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); border-radius: .5rem; font-family: var(--font-study-sans, Geist), system-ui, sans-serif; padding: .5rem .75rem; font-size: .875rem; }\n.ds-search::placeholder { color: var(--study-muted, oklch(0.45 0.008 248)); }\n.ds-search:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Calculator field",
+      "kind": "input",
+      "refersTo": "subnet-input",
+      "description": "A labeled input for an IPv4 address or prefix.",
+      "html": "<label class=\"ds-subnet-label\">IPv4-cím<input class=\"ds-subnet-input\" type=\"text\" value=\"10.0.0.1\"></label>",
+      "css": ".ds-subnet-label { display: grid; gap: .5rem; color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); font-size: .865rem; font-weight: 610; font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-subnet-input { width: 100%; min-height: 3rem; padding-inline: .75rem; border: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); border-radius: .55rem; background: var(--study-bg, oklch(1 0 0)); color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); caret-color: var(--study-primary, #2d57a4); font: .93rem var(--font-study-mono, Geist Mono), ui-monospace, monospace; }\n.ds-subnet-input { box-sizing: border-box; }\n.ds-subnet-input:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Study navigation",
+      "kind": "nav",
+      "refersTo": "navbar",
+      "description": "Jedlik Info identity and the current section.",
+      "html": "<nav class=\"ds-navbar\" aria-label=\"Tananyag\"><a class=\"ds-brand\" href=\"#kezdolap\"><svg class=\"ds-mark\" width=\"26\" height=\"28\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 645.9 673.8\"><path d=\"M282 193.8H400V473.8A200 200 0 0 1 3 508.5L119.2 488A82 82 0 0 0 282 473.8ZM522 193.8H640V473.8H522Z\" fill=\"#2d57a4\"/><circle cx=\"341\" cy=\"64.9\" r=\"64.9\" fill=\"#2d57a4\"/><circle cx=\"581\" cy=\"64.9\" r=\"64.9\" fill=\"#e61b20\"/></svg><svg class=\"ds-mark-dark\" width=\"26\" height=\"28\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 645.9 673.8\"><path d=\"M282 193.8H400V473.8A200 200 0 0 1 3 508.5L119.2 488A82 82 0 0 0 282 473.8ZM522 193.8H640V473.8H522Z\" fill=\"#e7e9ea\"/><circle cx=\"341\" cy=\"64.9\" r=\"64.9\" fill=\"#e7e9ea\"/><circle cx=\"581\" cy=\"64.9\" r=\"64.9\" fill=\"#e61b20\"/></svg><span class=\"ds-brand-name\">Jedlik Info</span><span class=\"ds-section\">Ágazati</span></a><a class=\"ds-nav-active\" aria-current=\"page\" href=\"#gyakorlas\">Gyakorlás</a></nav>",
+      "css": ".ds-navbar { display: flex; align-items: center; justify-content: space-between; min-height: 68px; padding-inline: var(--study-gutter, 1.25rem); background: var(--study-surface, oklch(0.9784 0.0011 197.1387)); border-bottom: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); white-space: nowrap; text-decoration: none; }\n.ds-brand-name { font-size: 1rem; font-weight: 700; letter-spacing: -.025em; }\n.ds-section { margin-inline-start: .2rem; padding-inline-start: .7rem; border-inline-start: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); color: var(--study-muted, oklch(0.45 0.008 248)); font-size: .865rem; font-weight: 500; }\n.ds-mark-dark, :host-context(.dark) .ds-mark { display: none; }\n:host-context(.dark) .ds-mark-dark { display: block; }\n.ds-nav-active { color: var(--study-primary, #2d57a4); font-weight: 650; font-size: .875rem; text-decoration: none; }\n.ds-navbar a:hover { color: var(--study-primary, #2d57a4); }\n.ds-navbar a:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Practice topic link",
+      "kind": "custom",
+      "refersTo": "topic-icon",
+      "description": "A study choice with a tinted icon and a short description.",
+      "html": "<a class=\"ds-topic\" href=\"#halozat\"><span class=\"ds-topic-icon\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 9a6 6 0 1 0 12 0a6 6 0 0 0 -12 0\"/><path d=\"M12 3c1.333 .333 2 2.333 2 6s-.667 5.667 -2 6\"/><path d=\"M12 3c-1.333 .333 -2 2.333 -2 6s.667 5.667 2 6\"/><path d=\"M6 9h12\"/><path d=\"M3 20h7\"/><path d=\"M14 20h7\"/><path d=\"M10 20a2 2 0 1 0 4 0a2 2 0 0 0 -4 0\"/><path d=\"M12 15v3\"/></svg></span><span><strong>Hálózat</strong><span class=\"ds-topic-description\">Számolj alhálózatot, és vizsgáld meg, mikor kell átjáró.</span></span><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l14 0\"/><path d=\"M13 18l6 -6\"/><path d=\"M13 6l6 6\"/></svg></a>",
+      "css": ".ds-topic { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); text-decoration: none; font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-topic:hover strong { color: var(--study-primary, #2d57a4); }\n.ds-topic-icon { display: grid; place-items: center; width: 2.65rem; aspect-ratio: 1; margin-bottom: .35rem; border-radius: .625rem; background: var(--study-wash, #eaf0fb); color: var(--study-primary, #2d57a4); }\n.ds-topic-icon { margin: 0; }\n.ds-topic-description { display: block; color: var(--study-muted, oklch(0.45 0.008 248)); font-size: .92rem; line-height: 1.6; }\n.ds-topic > svg { color: var(--study-primary, #2d57a4); }\n.ds-topic:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }"
+    },
+    {
+      "name": "Exercise answer",
+      "kind": "custom",
+      "refersTo": "exercise-answer",
+      "description": "A native details disclosure that starts collapsed.",
+      "html": "<details class=\"ds-answer\"><summary>Megoldás</summary><p>A hálózati cím <code>192.168.10.64</code>.</p></details>",
+      "css": ".ds-answer { margin-block: 1.25rem 1.75rem; padding: 0 1rem; border: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); border-radius: .65rem; background: var(--study-surface, oklch(0.9784 0.0011 197.1387)); }\n.ds-answer { color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-answer[open] { padding-bottom: 1rem; }\n.ds-answer summary + * { margin-top: .25rem; }\n.ds-answer summary { color: var(--study-primary, #2d57a4); }\n.ds-answer code { font-family: var(--font-study-mono, Geist Mono), ui-monospace, monospace; }\n.ds-answer summary { display: flex; align-items: center; justify-content: space-between; min-height: 2.875rem; gap: .75rem; cursor: pointer; list-style: none; font-size: .9rem; font-weight: 620; }\n.ds-answer summary { font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-answer summary::-webkit-details-marker { display: none; }\n.ds-answer summary::after { content: \"\"; flex: none; width: .46rem; height: .46rem; margin-inline-end: .1rem; border-inline-end: 2px solid currentColor; border-block-end: 2px solid currentColor; transform: rotate(45deg); transition: transform 160ms ease-out; }\n.ds-answer[open] > summary::after { transform: rotate(225deg); }\n.ds-answer summary:focus-visible { outline: 2px solid var(--study-primary, #2d57a4); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { .ds-answer summary::after { transition: none; } }"
+    },
+    {
+      "name": "Practice test",
+      "kind": "card",
+      "refersTo": "study-quiz",
+      "description": "Four native radio choices with progress and an explicit submit action.",
+      "html": "<section class=\"study-quiz\"><form><div class=\"study-quiz-header\"><p class=\"study-quiz-topic\">Hálózat</p><p>1. kérdés / 60</p></div><fieldset class=\"study-quiz-question\"><legend><code>192.168.10.70/26</code>Mi ennek az IP-címnek a hálózati címe?</legend><div class=\"study-quiz-choices\"><label class=\"study-quiz-choice\"><input type=\"radio\" name=\"answer\" required><span>192.168.10.0</span></label><label class=\"study-quiz-choice\"><input type=\"radio\" name=\"answer\" required><span>192.168.10.70</span></label><label class=\"study-quiz-choice\"><input type=\"radio\" name=\"answer\" required><span>192.168.10.64</span></label><label class=\"study-quiz-choice\"><input type=\"radio\" name=\"answer\" required><span>192.168.10.127</span></label></div></fieldset><button type=\"button\" class=\"study-quiz-button\">Válasz ellenőrzése</button></form></section>",
+      "css": ".study-quiz {\n  margin-top: 1.5rem;\n  padding: clamp(1.35rem, 3.15vw, 2.45rem);\n  border-radius: var(--study-radius, .875rem);\n  background: var(--study-panel, #122549);\n  color: #f6f9ff;\n  color-scheme: dark;\n  scroll-margin-top: calc(var(--nextra-navbar-height, 68px) + 1rem);\n}\n\n.study-quiz-header {\n  display: flex;\n  align-items: baseline;\n  justify-content: space-between;\n  flex-wrap: wrap;\n  gap: .45rem .75rem;\n  padding-bottom: .95rem;\n  border-bottom: 1px solid var(--study-panel-line, #607cae);\n}\n\n.study-quiz-header .study-quiz-topic {\n  color: inherit;\n  display: flex;\n  align-items: center;\n  gap: .6rem;\n  font-size: .99rem;\n  font-weight: 650;\n}\n\n.study-quiz-header p {\n  color: var(--study-panel-muted, #c4d4f0);\n  font-size: .8rem;\n  font-variant-numeric: tabular-nums;\n}\n\n.study-quiz-question {\n  min-inline-size: 0;\n  margin-top: 1.15rem;\n}\n\n.study-quiz-question legend,\n.study-quiz .study-quiz-results h2 {\n  max-inline-size: 100%;\n  color: inherit;\n  font-size: clamp(1.05rem, 1.55vw, 1.25rem);\n  font-weight: 640;\n  line-height: 1.4;\n  overflow-wrap: anywhere;\n  scroll-margin-top: calc(var(--nextra-navbar-height, 68px) + 1rem);\n}\n\n.study-quiz-question legend code {\n  display: block;\n  margin-bottom: .3rem;\n  color: var(--study-quiz-accent, #b7d0ff);\n  font: 600 1em var(--font-study-mono, Geist Mono), ui-monospace, monospace;\n  white-space: pre-wrap;\n}\n\n.study-quiz-choices {\n  display: grid;\n  gap: .42rem;\n  margin-top: 1rem;\n}\n\n.study-quiz-choice {\n  display: grid;\n  grid-template-columns: auto minmax(0, 1fr) auto;\n  align-items: center;\n  min-height: 2.65rem;\n  gap: .6rem;\n  padding: .5rem .65rem;\n  border: 1px solid var(--study-panel-line, #607cae);\n  border-radius: .55rem;\n  font-size: .94rem;\n  line-height: 1.4;\n  overflow-wrap: anywhere;\n}\n\n.study-quiz-choice input {\n  appearance: auto;\n  width: 1rem;\n  height: 1rem;\n  accent-color: var(--study-quiz-accent, #b7d0ff);\n}\n\n.study-quiz-choice:has(input:enabled) {\n  cursor: pointer;\n}\n\n.study-quiz-choice:hover:has(input:enabled),\n.study-quiz-choice:has(input:checked:enabled),\n.study-quiz-choice[data-result=\"correct\"] {\n  border-color: var(--study-quiz-accent, #b7d0ff);\n  background: color-mix(in srgb, var(--study-quiz-accent, #b7d0ff) 15%, transparent);\n}\n\n.study-quiz-answer-label {\n  color: var(--study-panel-muted, #c4d4f0);\n  font-size: .8rem;\n  font-weight: 620;\n}\n\n.study-quiz-choice[data-result=\"correct\"] .study-quiz-answer-label {\n  color: var(--study-quiz-accent, #b7d0ff);\n}\n\n.study-quiz-feedback p,\n.study-quiz-results p {\n  margin-top: .9rem;\n  color: var(--study-panel-muted, #c4d4f0);\n  font-size: .9rem;\n  line-height: 1.6;\n}\n\n.study-quiz-feedback strong {\n  color: #f6f9ff;\n}\n\n.study-quiz-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-height: 2.75rem;\n  gap: .5rem;\n  margin-top: 1rem;\n  padding: .55rem .85rem;\n  border-radius: .625rem;\n  background: var(--study-quiz-accent, #b7d0ff);\n  color: #122549;\n  cursor: pointer;\n  font-size: .9rem;\n  font-weight: 650;\n}\n\n.study-quiz-button:hover {\n  background: #d3e2ff;\n}\n\n.study-quiz :where(legend, h2, input, button):focus-visible {\n  outline: 2px solid var(--study-quiz-accent, #b7d0ff);\n  outline-offset: 3px;\n}\n\n.study-quiz-results {\n  padding-block: .25rem .5rem;\n}\n\n.study-quiz-results strong {\n  display: block;\n  color: #f6f9ff;\n  font-size: 2.5rem;\n  line-height: 1.16;\n  font-variant-numeric: tabular-nums;\n}"
+    },
+    {
+      "name": "Subnet result list",
+      "kind": "card",
+      "refersTo": "subnet-calculator",
+      "description": "A surface with thin rules and aligned monospace values.",
+      "html": "<section class=\"ds-calculator\"><h2>Az alhálózat adatai</h2><dl><div><dt>Hálózati cím</dt><dd>10.0.0.0</dd></div><div><dt>Alhálózati maszk</dt><dd>255.255.255.0</dd></div><div><dt>Kiosztható címek száma</dt><dd>254</dd></div></dl></section>",
+      "css": ".ds-calculator { margin-top: 2rem; border: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); border-radius: var(--study-radius, .875rem); background: var(--study-surface, oklch(0.9784 0.0011 197.1387)); padding: 1.35rem clamp(1rem, 3vw, 1.6rem); color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); font-family: var(--font-study-sans, Geist), system-ui, sans-serif; }\n.ds-calculator h2 { margin-bottom: .65rem; color: var(--study-ink, oklch(0.1884 0.0128 248.5103)); font-size: 1.16rem; font-weight: 660; letter-spacing: -.02em; margin-top: 0; }\n.ds-calculator dl { margin: 0; }\n.ds-calculator dl > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: baseline; gap: .5rem 1rem; padding-block: .6rem; font-size: .875rem; }\n.ds-calculator dl > div + div { border-top: 1px solid var(--study-border, oklch(0.9317 0.0118 231.6594)); }\n.ds-calculator dt { color: var(--study-muted, oklch(0.45 0.008 248)); }\n.ds-calculator dd { justify-self: end; font-family: var(--font-study-mono, Geist Mono), ui-monospace, monospace; text-align: end; overflow-wrap: anywhere; margin: 0; }\n@media (max-width: 23rem) { .ds-calculator dl > div { grid-template-columns: minmax(0, 1fr); } .ds-calculator dd { justify-self: start; text-align: start; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Jedlik Info Study Guide",
+    "overview": "Ágazati carries the established lowercase ji mark and Geist typography into a quiet, compact reading interface. White and black page surfaces with fine dividers give Hungarian lesson headings, practice prompts, and navigation a clear hierarchy.\n\nA navy panel gives the practice test its own field. Labeled controls, short descriptions, and native answer disclosures keep the material easy to scan and use.",
+    "keyCharacteristics": [
+      "Authentic ji mark beside the Jedlik Info wordmark, with a matching variant for each theme.",
+      "White and black reading surfaces with crest blue for actions and focus.",
+      "Geist text and Geist Mono for code and network values.",
+      "Flat, ruled lists and compact, labeled controls."
+    ],
+    "rules": [
+      {
+        "name": "The Blue for Actions Rule",
+        "body": "Apply the current theme's crest blue to actions, active navigation, and focus. Keep reading text in ink and supporting descriptions in the secondary neutral.",
+        "section": "colors"
+      },
+      {
+        "name": "The Monospace for Values Rule",
+        "body": "Set code, IPv4 addresses, prefix input, and calculator values in Geist Mono. Set questions, explanations, and field labels in Geist.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Lists Rule",
+        "body": "Use shared dividing lines for topic choices, practice links, tool links, and calculation results. Hover can wash a topic cell or turn the actionable text blue.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the supplied ji artwork for the current theme.",
+      "Do use shared rules to group related choices and results.",
+      "Do wait for the student to submit a quiz choice before showing the answer."
+    ],
+    "donts": []
+  }
+}

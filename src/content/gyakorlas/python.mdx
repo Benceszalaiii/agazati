@@ -1,0 +1,74 @@
+import { ExerciseAnswer } from "@/components/ExerciseAnswer";
+
+export const metadata = {
+  title: "Python-feladatok",
+  description: "Három rövid feladat Python-ciklusokkal, listákkal és fájlkezeléssel.",
+};
+
+# Python-feladatok
+
+Először papíron gondold végig a futást, majd próbáld ki a kódot a saját Python-környezetedben.
+
+## Mi kerül a képernyőre?
+
+Milyen értéket ír ki az alábbi program? Írd fel az `osszeg` változó értékét minden cikluslépés után.
+
+```python
+osszeg = 0
+
+for szam in range(1, 7):
+    if szam % 2 == 0:
+        osszeg += szam
+
+print(osszeg)
+```
+
+<ExerciseAnswer>
+
+A `range(1, 7)` az 1-től 6-ig terjedő számokat adja. Az összeg csak a 2, 4 és 6 hozzáadásakor változik. A ciklus végén az értékek sorban 0, 2, 2, 6, 6 és 12. A program `12`-t ír ki.
+
+</ExerciseAnswer>
+
+## Átmentek a próbavizsgán?
+
+Írj egy `sikeresek(pontok, kuszob)` függvényt, amely visszaadja, hány pontszám legalább akkora, mint a megadott küszöb. Próbáld ki a `[41, 50, 64, 49, 50]` listával és 50-es küszöbbel. Az üres listát is ellenőrizd.
+
+<ExerciseAnswer>
+
+```python
+def sikeresek(pontok, kuszob):
+    darab = 0
+    for pont in pontok:
+        if pont >= kuszob:
+            darab += 1
+    return darab
+
+assert sikeresek([41, 50, 64, 49, 50], 50) == 3
+assert sikeresek([], 50) == 0
+```
+
+A `>=` feltétel miatt a küszöbbel azonos eredmény is beleszámít.
+
+</ExerciseAnswer>
+
+## Összesítés fájlból
+
+A `pontok.txt` minden nem üres sorában egy egész szám áll. Írj programot, amely megadja az átlagot, üres fájl esetén pedig kiírja, hogy „Nincs adat”. Próbáld ki a 10, 20 és 30 ponttal is.
+
+<ExerciseAnswer>
+
+```python
+with open("pontok.txt", encoding="utf-8") as fajl:
+    pontok = [int(sor) for sor in fajl if sor.strip()]
+
+if pontok:
+    print(sum(pontok) / len(pontok))
+else:
+    print("Nincs adat")
+```
+
+Az üres sorokat a `strip()` után kapott üres szöveg kiszűri. A három példa átlaga 20.0.
+
+</ExerciseAnswer>
+
+Ismétléshez nyisd meg a [ciklusok](/py/loops), a [függvények](/py/functions) vagy a [fájlkezelés](/py/files) jegyzetét.

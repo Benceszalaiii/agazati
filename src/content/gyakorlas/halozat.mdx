@@ -1,0 +1,52 @@
+import { ExerciseAnswer } from "@/components/ExerciseAnswer";
+
+export const metadata = {
+  title: "Hálózati feladatok",
+  description: "Három feladat az IPv4-alhálózatok, a címkiosztás és az alapértelmezett átjáró gyakorlásához.",
+};
+
+# Hálózati feladatok
+
+Írd le a címeket és az indoklást, majd ellenőrizd a számításaidat az [alhálózat-kalkulátorral](/halozat/calculate).
+
+## Egy /27-es alhálózat adatai
+
+A géped címe `192.168.10.77/27`. Add meg az alhálózati maszkot, a hálózati és a szórási címet, valamint a kiosztható címek tartományát.
+
+<ExerciseAnswer>
+
+A /27-es előtag mellett 5 bit marad a gépeknek. Egy blokk 32 címet foglal el, a maszk `255.255.255.224`. A 77 a 64 és 95 közötti blokkba esik.
+
+| Adat | Érték |
+| --- | --- |
+| Hálózati cím | `192.168.10.64` |
+| Szórási cím | `192.168.10.95` |
+| Kiosztható tartomány | `192.168.10.65` – `192.168.10.94` |
+| Kiosztható címek száma | 30 |
+
+</ExerciseAnswer>
+
+## Két terem címkiosztása
+
+A `192.168.20.0/24` hálózatból ossz ki külön alhálózatot két teremnek. Az egyik 50, a másik 25 eszköznek igényel címet. Mekkora a két legkisebb megfelelő alhálózat? Adj egy ütközésmentes kiosztást.
+
+<ExerciseAnswer>
+
+- 50 eszközhöz /26 kell, amelyben 62 cím osztható ki. Választható a `192.168.20.0/26` hálózat, a kiosztható címek `.1`–`.62`.
+- 25 eszközhöz /27 kell, amelyben 30 cím osztható ki. Választható a `192.168.20.64/27` hálózat, a kiosztható címek `.65`–`.94`.
+
+A nagyobb hálózat szórási címe `.63`, a kisebbé `.95`. A két címtartomány nem fedi egymást.
+
+</ExerciseAnswer>
+
+## Mikor kell átjáró?
+
+A gép címe `192.168.20.14/26`. A helyi hálózat két másik címe `192.168.20.33` és `192.168.20.65`. Melyik célhoz kell alapértelmezett átjáró, ha nincs egyéb útvonal beállítva?
+
+<ExerciseAnswer>
+
+A saját hálózat a `192.168.20.0/26` blokk. A `.33` ebben a blokkban van, így ugyanazon a helyi szegmensen közvetlenül elérhető. A `.65` a következő /26-os blokkba esik, ezért a gép az alapértelmezett átjárón keresztül küldi oda a csomagot.
+
+</ExerciseAnswer>
+
+Tovább a [hálózati jegyzetekhez](/halozat) vagy a [Packet Tracer-parancsokhoz](/halozat/commands).

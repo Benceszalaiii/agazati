@@ -1,116 +1,98 @@
-"use server";
-import "./globals.css";
-import { Footer, Layout, Navbar } from "nextra-theme-docs";
-import { Banner, Head } from "nextra/components";
+import type { Metadata } from "next";
+import Image from "next/image";
+import localFont from "next/font/local";
+import { IconArrowUpRight } from "@tabler/icons-react";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
+import { Footer, LastUpdated, Layout, Navbar, ThemeSwitch } from "nextra-theme-docs";
+import { Head, Search } from "nextra/components";
 import { getPageMap } from "nextra/page-map";
 import "nextra-theme-docs/style.css";
-import Link from "next/link";
-import { Metadata } from "next";
-import { AuroraText } from "@/components/magicui/aurora-text";
-import { Analytics } from "@vercel/analytics/next";
-import { GoogleAnalytics } from "@next/third-parties/google";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { redirect } from 'next/navigation'
+import "./globals.css";
 
+const geist = localFont({
+  src: "../../assets/fonts/Geist-Variable.woff2",
+  variable: "--font-study-sans",
+  weight: "100 900",
+  display: "swap",
+});
 
-const banner = (
-  <Banner storageKey="AGAZATI_BANNER_DISMISSED">
-    Frissített felület ✨ Hozzáférés mindenkinek{" "}
-  </Banner>
-);
-const navbar = (
-  <Navbar
-    logo={
-      <AuroraText colors={["#22c55e", "#6d28d9", "#059669", "#9333ea"]}>
-        Khrone Ágazati
-      </AuroraText>
-    }
-    // ... Your additional navbar options
-  />
-);
-const metadata: Metadata = {
+const geistMono = localFont({
+  src: "../../assets/fonts/GeistMono-Variable.woff2",
+  variable: "--font-study-mono",
+  weight: "100 900",
+  display: "swap",
+  preload: false,
+});
+
+export const metadata: Metadata = {
   title: {
-    default: "Ágazati",
-    template: "%s | Khrone",
+    default: "Ágazati felkészülés | Jedlik Info",
+    template: "%s | Jedlik Info",
   },
+  description: "Magyar nyelvű informatika jegyzetek és gyakorlófeladatok az ágazati vizsgához.",
+  icons: { icon: "/brand/jedlik-info-icon.svg" },
+  appleWebApp: { title: "Jedlik Info Ágazati" },
 };
-export async function generateMetadata(): Promise<Metadata> {
-  return metadata;
-}
-const footer = (
-  <Footer className="flex flex-row gap-2 items-center justify-center">
-    Copyright {new Date().getFullYear()} ©{" "}
-    <Link
-      href={"https://khrone.tech"}
-      className="font-semibold text-lg mx-2 text-green-500 tracking-wide font-mono"
-    >
-      Khrone
-    </Link>
-  </Footer>
-);
-export default async function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-return redirect('https://11carclub.eu');
+
+function JedlikBrand({ withSection = false }: { withSection?: boolean }) {
   return (
-    <html
-      // Not required, but good for SEO
-      lang="hu"
-      // Required to be set
-      dir="ltr"
-      // Suggested by `next-themes` package https://github.com/pacocoursey/next-themes#with-app
-      suppressHydrationWarning
-    >
-      <Head
-        color={{
-          hue: 278,
-        }}
-        // ... Your additional head options
-      >
-        <meta
-          name="apple-mobile-web-app-status-bar-style"
-          content="black-translucent"
-        />
-        <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-title" content="Khrone Ágazati" />
-        <link
-          rel="icon"
-          href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>"
-        />
-        {/* Your additional tags should be passed as `children` of `<Head>` element */}
-      </Head>
+    <span className="study-brand">
+      <span className="study-brand-mark" aria-hidden="true">
+        <Image src="/brand/jedlik-info-mark.svg" width={26} height={27} alt="" className="study-mark-light" />
+        <Image src="/brand/jedlik-info-mark-dark.svg" width={26} height={27} alt="" className="study-mark-dark" />
+      </span>
+      <span className="study-brand-name">Jedlik Info</span>
+      {withSection && <span className="study-brand-section">Ágazati</span>}
+    </span>
+  );
+}
+
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="hu" dir="ltr" className={geist.variable + " " + geistMono.variable} suppressHydrationWarning>
+      <Head color={{ hue: 219, saturation: 57, lightness: { light: 41, dark: 69 } }} />
       <body>
-        <div
-          className="fixed top-0 left-0 w-full h-full -z-10 md:bg-[url('../../public/background-light.svg')] opacity-50 bg-[url(../../public/background-light.svg)] dark:bg-[url(../../public/background.svg)] bg-cover bg-no-repeat bg-bottom-left md:dark:bg-left;
-"
-        ></div>
-        <Analytics />
-        <SpeedInsights />
-        <GoogleAnalytics gaId="G-D3XNH4Q8XG" />
         <Layout
-          banner={banner}
-          navbar={navbar}
-          themeSwitch={{
-            light: "Világos mód",
-            dark: "Sötét mód",
-            system: "Rendszer",
-          }}
-          editLink={false}
-          toc={{
-            backToTop: false,
-            float: true,
-          }}
-          feedback={{
-            content: "",
-          }}
-          pageMap={await getPageMap()}
+          navbar={
+            <Navbar className="study-navbar" logo={<JedlikBrand withSection />}>
+              <ThemeSwitch lite className="study-nav-theme" />
+            </Navbar>
+          }
+          footer={
+            <Footer className="study-footer">
+              <div>
+                <JedlikBrand />
+                <p>Nem hivatalos, magánjellegű projekt.</p>
+              </div>
+              <a href="https://jedlik.info/">jedlik.info <IconArrowUpRight size={15} aria-hidden="true" /></a>
+            </Footer>
+          }
+          search={
+            <Search
+              aria-label="Keresés a tananyagban"
+              placeholder="Keresés…"
+              emptyResult="Nincs találat."
+              errorText="A keresőindex nem tölthető be."
+              loading="Keresés…"
+            />
+          }
           docsRepositoryBase="https://github.com/Benceszalaiii/agazati"
-          footer={footer}
+          pageMap={await getPageMap()}
+          themeSwitch={{ light: "Világos", dark: "Sötét", system: "Rendszer" }}
+          lastUpdated={<LastUpdated locale="hu-HU">Utoljára frissítve</LastUpdated>}
+          sidebar={{ autoCollapse: true, defaultMenuCollapseLevel: 1 }}
+          toc={{ title: "Ezen az oldalon", backToTop: "Vissza az elejére" }}
+          copyPageButton={false}
+          editLink={false}
+          feedback={{ content: null }}
         >
           {children}
         </Layout>
+        <Analytics />
+        <SpeedInsights />
+        <GoogleAnalytics gaId="G-D3XNH4Q8XG" />
       </body>
     </html>
   );
