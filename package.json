@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build --webpack && pagefind --site .next/server/app --output-path public/_pagefind",
+    "build": "next build --webpack && bun scripts/build-search.mjs",
     "start": "next start",
     "lint": "eslint ."
   },
