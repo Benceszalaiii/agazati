@@ -1,4 +1,5 @@
 import { StudyQuiz } from "@/components/StudyQuiz";
+import { Callout } from "nextra/components";
 
 export const metadata = {
   title: "Gyakorlóteszt",
@@ -8,5 +9,9 @@ export const metadata = {
 # Gyakorlóteszt
 
 Kérdésenként egy helyes válasz van. A válasz ellenőrzése után láthatod a magyarázatot.
+
+<Callout type="info">
+  A teszt állása automatikusan mentődik ebben a böngészőben, így újratöltés után is onnan folytathatod, ahol abbahagytad. Az **Újrakezdés** törli a mentett állást.
+</Callout>
 
 <StudyQuiz />
